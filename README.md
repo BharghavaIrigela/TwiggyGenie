@@ -145,3 +145,16 @@ See [Catalogue Feasibility Audit](CATALOGUE_AUDIT.md)
 for the detailed investigation.
 
 The official evaluation score remains unchanged.
+
+## Vercel deployment (PostgreSQL)
+
+Import the repository using the FastAPI preset, repository root `./`.
+Connect a PostgreSQL database through Vercel Marketplace and supply its
+private connection string as `DATABASE_URL` (or `POSTGRES_URL`). Set
+`GEMINI_API_KEY`, `GEMINI_MODEL=gemini-3.1-flash-lite`, and `PUBLIC_URL` to
+the actual production HTTPS URL. Local development still uses SQLite when
+no PostgreSQL connection string is set. PostgreSQL uses a transaction-level
+advisory lock to preserve the existing serialized-write checkout semantics.
+Vercel's public `/health`, `/api/eval/token`, and `/mcp` endpoints must be
+verified after deployment. The local evaluation results are not production
+verification. No database credentials should be committed.

@@ -39,7 +39,14 @@ class ManagedConnection(sqlite3.Connection):
         finally:
             self.close()
 
+from .pgstorage import postgres_connection, postgres_url
+
 def db():
+    url=postgres_url()
+    if url:
+        return postgres_connection(url)
+    if os.getenv("VERCEL") == "1":
+        raise RuntimeError("Set DATABASE_URL using Vercel Marketplace storage")
     path=Path(os.getenv("TWIGGY_DB",str(ROOT/"runtime/twiggy.sqlite")))
     path.parent.mkdir(parents=True,exist_ok=True)
     c=sqlite3.connect(path,timeout=15,factory=ManagedConnection);c.row_factory=sqlite3.Row
