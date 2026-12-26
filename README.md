@@ -128,3 +128,20 @@ The original dataset and evaluation criteria were preserved.
 
 Detailed evidence: evals/final_verified_31/
 Live deployment verification: pending.
+
+## Final regression and catalogue validation
+
+- All 20 regression tests passed.
+- Dedicated high-value confirmation test passed.
+- Genuine Gemini task success: 35/40 (87.5%).
+- Zero measured constraint violations.
+- Targeted clarification tests: 6/6 passed.
+
+The five remaining failed intents were investigated against
+the original catalogue. No matching dishes were found using
+the documented audit criteria.
+
+See [Catalogue Feasibility Audit](CATALOGUE_AUDIT.md)
+for the detailed investigation.
+
+The official evaluation score remains unchanged.
