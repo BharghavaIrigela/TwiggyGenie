@@ -1,0 +1,2 @@
+# AI usage disclosure
+ChatGPT was used to analyze the official brief/dataset, generate source, documentation, tests and evaluation runner, execute tests, inspect failures, and package the project. No human manual verification, GitHub creation, hosting action or live Gemini test is claimed. Local Python MCP smoke and offline evaluation were actually run in the development environment. Participant must review source, run genuine model evals, test deployment, and accurately disclose assistance according to competition rules. This is not an assertion of independent authorship.

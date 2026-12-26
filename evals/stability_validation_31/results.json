@@ -1,0 +1,272 @@
+[
+  {
+    "id": 4,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Delhi"
+    },
+    "intent": "something nice",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 19919,
+    "input_tokens": 466,
+    "output_tokens": 14,
+    "actual": {
+      "answer": "What kind of cuisine or dish are you in the mood for today?",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 466,
+        "output_tokens": 14,
+        "requests": 1
+      },
+      "latency_ms": 19869,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 11,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Pune"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 2357,
+    "input_tokens": 474,
+    "output_tokens": 10,
+    "actual": {
+      "answer": "Which dish would you like to change?",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 474,
+        "output_tokens": 10,
+        "requests": 1
+      },
+      "latency_ms": 2318,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 18,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Chennai"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 28293,
+    "input_tokens": 474,
+    "output_tokens": 10,
+    "actual": {
+      "answer": "Which dish would you like to change?",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 474,
+        "output_tokens": 10,
+        "requests": 1
+      },
+      "latency_ms": 28253,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 25,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Bengaluru"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 6212,
+    "input_tokens": 475,
+    "output_tokens": 10,
+    "actual": {
+      "answer": "Which dish would you like to change?",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 475,
+        "output_tokens": 10,
+        "requests": 1
+      },
+      "latency_ms": 6173,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 32,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Mumbai"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 34297,
+    "input_tokens": 474,
+    "output_tokens": 10,
+    "actual": {
+      "answer": "Which dish would you like to change?",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 474,
+        "output_tokens": 10,
+        "requests": 1
+      },
+      "latency_ms": 34257,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 39,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Delhi"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 54352,
+    "input_tokens": 474,
+    "output_tokens": 10,
+    "actual": {
+      "answer": "Which dish would you like to change?",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 474,
+        "output_tokens": 10,
+        "requests": 1
+      },
+      "latency_ms": 54311,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  }
+]

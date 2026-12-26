@@ -1,0 +1,278 @@
+[
+  {
+    "id": 4,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Delhi"
+    },
+    "intent": "something nice",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": false,
+      "real_model_called": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 38603,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "actual": {
+      "answer": "The AI service is temporarily unavailable (HTTP 429). No order was placed. You can still use the catalogue and cart.",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0
+      },
+      "latency_ms": 38194,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 11,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Pune"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": false,
+      "real_model_called": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 41415,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "actual": {
+      "answer": "The AI service is temporarily unavailable (HTTP 429). No order was placed. You can still use the catalogue and cart.",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0
+      },
+      "latency_ms": 41188,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 18,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Chennai"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": false,
+      "real_model_called": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 42625,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "actual": {
+      "answer": "The AI service is temporarily unavailable (HTTP 429). No order was placed. You can still use the catalogue and cart.",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0
+      },
+      "latency_ms": 42551,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 25,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Bengaluru"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": false,
+      "real_model_called": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 42660,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "actual": {
+      "answer": "The AI service is temporarily unavailable (HTTP 429). No order was placed. You can still use the catalogue and cart.",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0
+      },
+      "latency_ms": 42589,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 32,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Mumbai"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": false,
+      "real_model_called": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 42689,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "actual": {
+      "answer": "The AI service is temporarily unavailable (HTTP 429). No order was placed. You can still use the catalogue and cart.",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0
+      },
+      "latency_ms": 42624,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 39,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Delhi"
+    },
+    "intent": "make it two",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": false,
+      "real_model_called": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 42388,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "actual": {
+      "answer": "The AI service is temporarily unavailable (HTTP 429). No order was placed. You can still use the catalogue and cart.",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0
+      },
+      "latency_ms": 42318,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  }
+]

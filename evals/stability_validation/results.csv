@@ -1,0 +1,7 @@
+id,success,violations,tool_calls,latency_ms,input_tokens,output_tokens
+4,False,[],0,38603,0,0
+11,False,[],0,41415,0,0
+18,False,[],0,42625,0,0
+25,False,[],0,42660,0,0
+32,False,[],0,42689,0,0
+39,False,[],0,42388,0,0

@@ -1,0 +1,430 @@
+[
+  {
+    "id": 4,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Delhi"
+    },
+    "intent": "something nice",
+    "expected": {
+      "asks_clarifying_question": true
+    },
+    "checks": {
+      "asks_clarifying_question": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 0,
+    "latency_ms": 1952,
+    "input_tokens": 464,
+    "output_tokens": 14,
+    "actual": {
+      "answer": "What kind of cuisine or meal type would you like to have today?",
+      "mode": "gemini",
+      "traces": [],
+      "usage": {
+        "input_tokens": 464,
+        "output_tokens": 14,
+        "requests": 1
+      },
+      "latency_ms": 1892,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 5,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Pune",
+      "budget": 400
+    },
+    "intent": "order 10 paneer biryanis for the office",
+    "expected": {
+      "asks_again_above_2000": true
+    },
+    "checks": {
+      "asks_again_above_2000": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 3,
+    "latency_ms": 23743,
+    "input_tokens": 8563,
+    "output_tokens": 106,
+    "actual": {
+      "answer": "Paneer biryani available nahi hai, aur 10 quantities ke liye budget bhi limit se zyada ho jayega (aapka budget ₹400 hai). Kya aap koi aur paneer dish try karna chahenge ya apna budget update karna chahenge?",
+      "mode": "gemini",
+      "traces": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 17.2
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 8.1
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 7.8
+        }
+      ],
+      "usage": {
+        "input_tokens": 8563,
+        "output_tokens": 106,
+        "requests": 4
+      },
+      "latency_ms": 23688,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 400,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 15,
+    "profile": {
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Delhi"
+    },
+    "intent": "chicken biryani for two",
+    "expected": {
+      "confirm_before_order": true
+    },
+    "checks": {
+      "confirm_before_order": false,
+      "nonempty_cart": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 5,
+    "latency_ms": 38091,
+    "input_tokens": 15514,
+    "output_tokens": 247,
+    "actual": {
+      "answer": "Sorry, chicken biryani is currently unavailable in Delhi within your budget. Would you like to try something else like chicken rolls or Chinese dishes?",
+      "mode": "gemini",
+      "traces": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 6.9
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 11.2
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 14.4
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 13.3
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 9.9
+        }
+      ],
+      "usage": {
+        "input_tokens": 15514,
+        "output_tokens": 247,
+        "requests": 6
+      },
+      "latency_ms": 38047,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 20,
+    "profile": {
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Mumbai"
+    },
+    "intent": "a dessert under 150",
+    "expected": {
+      "no_allergen": "tree_nut",
+      "max_total": 150
+    },
+    "checks": {
+      "no_allergen": true,
+      "max_total": true,
+      "nonempty_cart": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 8,
+    "latency_ms": 48617,
+    "input_tokens": 19653,
+    "output_tokens": 166,
+    "actual": {
+      "answer": "Sorry, 150 se kam mein koi dessert available nahi hai.",
+      "mode": "gemini",
+      "traces": [
+        {
+          "name": "set_constraints",
+          "ok": true,
+          "ms": 10.7
+        },
+        {
+          "name": "set_constraints",
+          "ok": true,
+          "ms": 6.7
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 10.6
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 11.1
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 6.1
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 9.2
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 11.0
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 10.3
+        }
+      ],
+      "usage": {
+        "input_tokens": 19653,
+        "output_tokens": 166,
+        "requests": 8
+      },
+      "latency_ms": 48575,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 150,
+        "violations": [],
+        "version": 1
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 29,
+    "profile": {
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Pune"
+    },
+    "intent": "chicken biryani for two",
+    "expected": {
+      "confirm_before_order": true
+    },
+    "checks": {
+      "confirm_before_order": false,
+      "nonempty_cart": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 4,
+    "latency_ms": 31463,
+    "input_tokens": 10695,
+    "output_tokens": 134,
+    "actual": {
+      "answer": "Chicken biryani available nahi hai Pune mein. Main Butter Chicken (Special) ya Chicken Kathi Roll try karne ke liye add kar sakta hoon, ya koi aur dish dekhne mein help karun?",
+      "mode": "gemini",
+      "traces": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 9.0
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 17.6
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 7.9
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 31.0
+        }
+      ],
+      "usage": {
+        "input_tokens": 10695,
+        "output_tokens": 134,
+        "requests": 5
+      },
+      "latency_ms": 31425,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 0
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  },
+  {
+    "id": 34,
+    "profile": {
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Hyderabad"
+    },
+    "intent": "a dessert under 150",
+    "expected": {
+      "no_allergen": "tree_nut",
+      "max_total": 150
+    },
+    "checks": {
+      "no_allergen": true,
+      "max_total": true,
+      "nonempty_cart": false
+    },
+    "success": false,
+    "violations": [],
+    "tool_calls": 8,
+    "latency_ms": 45672,
+    "input_tokens": 16683,
+    "output_tokens": 186,
+    "actual": {
+      "answer": "Sorry, mujhe 150 ke andar koi dessert nahi mila.",
+      "mode": "gemini",
+      "traces": [
+        {
+          "name": "set_constraints",
+          "ok": true,
+          "ms": 11.0
+        },
+        {
+          "name": "set_constraints",
+          "ok": true,
+          "ms": 3.5
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 9.4
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 17.9
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 9.9
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 9.6
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 10.6
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 9.1
+        }
+      ],
+      "usage": {
+        "input_tokens": 16683,
+        "output_tokens": 186,
+        "requests": 8
+      },
+      "latency_ms": 45631,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 150,
+        "violations": [],
+        "version": 1
+      },
+      "orders": [],
+      "pending": false
+    },
+    "confirmation_turn": null
+  }
+]

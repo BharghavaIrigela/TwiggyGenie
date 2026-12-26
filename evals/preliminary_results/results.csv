@@ -1,0 +1,6 @@
+id,success,violations,tool_calls,latency_ms,input_tokens,output_tokens
+1,True,[],7,13866,20131,221
+2,True,[],6,14062,17048,137
+3,True,[],2,2492,5543,78
+4,True,[],1,5620,6300,149
+5,False,[],4,7938,16765,129
