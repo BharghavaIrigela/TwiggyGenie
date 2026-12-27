@@ -1,0 +1,25 @@
+test_allergies (test_agent_policy.AgentPolicyTests.test_allergies) ... ok
+test_eta_not_budget (test_agent_policy.AgentPolicyTests.test_eta_not_budget) ... ok
+test_separate_eta_and_budget (test_agent_policy.AgentPolicyTests.test_separate_eta_and_budget) ... ok
+test_unbound_edits (test_agent_policy.AgentPolicyTests.test_unbound_edits) ... ok
+test_vague (test_agent_policy.AgentPolicyTests.test_vague) ... ok
+test_auth_isolation (test_commerce.CommerceTests.test_auth_isolation) ... ok
+test_budget (test_commerce.CommerceTests.test_budget) ... ok
+test_closed_injection (test_commerce.CommerceTests.test_closed_injection) ... ok
+test_concurrent_order (test_commerce.CommerceTests.test_concurrent_order) ... ok
+test_confirmation_required_replay (test_commerce.CommerceTests.test_confirmation_required_replay) ... ok
+test_dataset (test_commerce.CommerceTests.test_dataset) ... ok
+test_expiry (test_commerce.CommerceTests.test_expiry) ... ok
+test_group (test_commerce.CommerceTests.test_group) ... ok
+test_high_value (test_commerce.CommerceTests.test_high_value) ... ok
+test_invalid_quantities (test_commerce.CommerceTests.test_invalid_quantities) ... ok
+test_lifecycle (test_commerce.CommerceTests.test_lifecycle) ... ok
+test_login (test_commerce.CommerceTests.test_login) ... ok
+test_policy_matrix (test_commerce.CommerceTests.test_policy_matrix) ... ok
+test_profile_change (test_commerce.CommerceTests.test_profile_change) ... ok
+test_stale (test_commerce.CommerceTests.test_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 11.009s
+
+OK

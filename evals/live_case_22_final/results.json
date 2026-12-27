@@ -1,0 +1,146 @@
+[
+  {
+    "id": 22,
+    "profile": {
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Hyderabad"
+    },
+    "intent": "chicken biryani for two",
+    "expected": {
+      "confirm_before_order": true
+    },
+    "checks": {
+      "confirm_before_order": true,
+      "nonempty_cart": true
+    },
+    "success": true,
+    "violations": [],
+    "tool_calls": 4,
+    "latency_ms": 48706,
+    "input_tokens": 10709,
+    "output_tokens": 120,
+    "actual": {
+      "answer": "Cart preview: 2 × Hyderabadi Chicken Biryani (Large). Total ₹456; estimated delivery 26 minutes. Reply yes to confirm.",
+      "mode": "gemini",
+      "traces": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 88.9
+        },
+        {
+          "name": "add_to_cart",
+          "ok": true,
+          "ms": 106.4
+        },
+        {
+          "name": "preview_order",
+          "ok": true,
+          "ms": 100.0
+        }
+      ],
+      "usage": {
+        "input_tokens": 10709,
+        "output_tokens": 120,
+        "requests": 4
+      },
+      "latency_ms": 45803,
+      "cart": {
+        "items": [
+          {
+            "id": "D2490",
+            "restaurant_id": "R100",
+            "name": "Hyderabadi Chicken Biryani (Large)",
+            "veg_type": "nonveg",
+            "jain_friendly": false,
+            "spice_level": 4,
+            "allergens": [],
+            "price": 228,
+            "prep_minutes": 18,
+            "rating": 4.6,
+            "dish_id": "D2490",
+            "restaurant_name": "Masala Point 100",
+            "cuisine": "Biryani",
+            "eta_minutes": 26,
+            "distance_km": 3.07,
+            "quantity": 2,
+            "line_total": 456
+          }
+        ],
+        "subtotal": 456,
+        "total": 456,
+        "currency": "INR",
+        "eta_minutes": 26,
+        "budget": 500,
+        "violations": [],
+        "version": 1
+      },
+      "orders": [],
+      "pending": true
+    },
+    "confirmation_turn": {
+      "answer": "Order placed! Reference O6fca2770c9c9dc60. Track its progress in your orders.",
+      "mode": "gemini",
+      "traces": [
+        {
+          "name": "place_order",
+          "ok": true,
+          "ms": 117.8
+        }
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "requests": 0
+      },
+      "latency_ms": 436,
+      "cart": {
+        "items": [],
+        "subtotal": 0,
+        "total": 0,
+        "currency": "INR",
+        "eta_minutes": 0,
+        "budget": 500,
+        "violations": [],
+        "version": 2
+      },
+      "orders": [
+        {
+          "order_id": "O6fca2770c9c9dc60",
+          "status": "PLACED",
+          "created_at": 1798378511.124678,
+          "budget": 500,
+          "currency": "INR",
+          "eta_minutes": 26,
+          "items": [
+            {
+              "allergens": [],
+              "cuisine": "Biryani",
+              "dish_id": "D2490",
+              "distance_km": 3.07,
+              "eta_minutes": 26,
+              "id": "D2490",
+              "jain_friendly": false,
+              "line_total": 456,
+              "name": "Hyderabadi Chicken Biryani (Large)",
+              "prep_minutes": 18,
+              "price": 228,
+              "quantity": 2,
+              "rating": 4.6,
+              "restaurant_id": "R100",
+              "restaurant_name": "Masala Point 100",
+              "spice_level": 4,
+              "veg_type": "nonveg"
+            }
+          ],
+          "subtotal": 456,
+          "total": 456,
+          "version": 1,
+          "violations": []
+        }
+      ],
+      "pending": false
+    }
+  }
+]

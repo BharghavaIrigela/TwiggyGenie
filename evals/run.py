@@ -35,7 +35,7 @@ async def main():
         cases=cases[:a.limit]
     if not cases:parser.error("No cases selected")
     rows=[];out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
-    async with httpx.AsyncClient(base_url=a.url,timeout=300,trust_env=False) as h:
+    async with httpx.AsyncClient(base_url=a.url,timeout=httpx.Timeout(300.0,connect=30.0),trust_env=False,limits=httpx.Limits(max_keepalive_connections=0)) as h:
         health=(await h.get("/health")).json()
         if a.require_llm and health["agent"]!="gemini":raise SystemExit("GEMINI_API_KEY is required for genuine LLM evaluation.")
         for case in cases:
@@ -49,7 +49,7 @@ async def main():
                 if a.require_llm and (result["mode"]!="gemini" or not result["usage"]["requests"]):checks["real_model_called"]=False
                 outputs=[result]+([second] if second else [])
                 row={"id":case["id"],"profile":case["profile"],"intent":case["text"],"expected":case["expect"],"checks":checks,"success":all(checks.values()),"violations":violations,"tool_calls":sum(len(x["traces"]) for x in outputs),"latency_ms":round((time.perf_counter()-start)*1000),"input_tokens":sum(x["usage"]["input_tokens"] for x in outputs),"output_tokens":sum(x["usage"]["output_tokens"] for x in outputs),"actual":result,"confirmation_turn":second}
-            except Exception as exc:row={"id":case["id"],"success":False,"violations":[],"tool_calls":0,"latency_ms":round((time.perf_counter()-start)*1000),"input_tokens":0,"output_tokens":0,"error":str(exc)}
+            except Exception as exc:row={"id":case["id"],"success":False,"violations":[],"tool_calls":0,"latency_ms":round((time.perf_counter()-start)*1000),"input_tokens":0,"output_tokens":0,"error":repr(exc),"error_type":type(exc).__name__}
             rows.append(row);print(f"{case['id']:02d}: {'PASS' if row['success'] else 'FAIL'}",flush=True)
     rate_in=os.getenv("INPUT_USD_PER_MILLION");rate_out=os.getenv("OUTPUT_USD_PER_MILLION");lat=sorted(x["latency_ms"] for x in rows)
     inp=sum(x["input_tokens"] for x in rows);otp=sum(x["output_tokens"] for x in rows)

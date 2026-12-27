@@ -1,0 +1,1 @@
+PASS: real MCP SDK initialize, list, all 8 required tools, invalid/replayed confirmation, unauthorized rejection.
