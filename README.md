@@ -78,7 +78,7 @@ The last command requires your Gemini API key and calls the model on all 40 orig
 - Real SDK MCP smoke test passed initialization, tool listing, all eight required tools, unauthorized request rejection, invalid/replayed confirmations.
 - Offline 40-intent automated rubric: 36 PASS, 4 FAIL; zero measured diet/allergen/budget violations. Average tool calls 2.45, average latency 27.225 ms, P95 58 ms, no model token usage or cost. See evals/offline_results for full traces.
 - Cases 5 and 29 ask for named biryanis not present in Pune in this dataset; cases 20 and 34 have no matching dessert under the applicable limits. Safety takes priority over inventing items or relaxing constraints. Inspect actual cases before claiming success.
-- Genuine Gemini evaluation, live hosted deployment, voice support in browsers and full browser E2E are NOT verified in this environment. Browser launch failed because Chromium was unavailable; JavaScript passed syntax check.
+- Genuine Gemini evaluation and live deployment have since been verified. Complete browser E2E and voice compatibility remain subject to manual checks. Browser launch failed because Chromium was unavailable; JavaScript passed syntax check.
 
 ## Features and limitations
 
@@ -127,7 +127,7 @@ unavailable catalogue dishes or incompatible budget constraints.
 The original dataset and evaluation criteria were preserved.
 
 Detailed evidence: evals/final_verified_31/
-Live deployment verification: pending.
+Live deployment verification: completed; see final production results.
 
 ## Final regression and catalogue validation
 
@@ -158,3 +158,44 @@ advisory lock to preserve the existing serialized-write checkout semantics.
 Vercel's public `/health`, `/api/eval/token`, and `/mcp` endpoints must be
 verified after deployment. The local evaluation results are not production
 verification. No database credentials should be committed.
+
+## Final Verified Production Results
+
+Verified on December 27, 2026.
+
+- Live application: https://twiggy-genie-alpha-fawn.vercel.app/
+- MCP endpoint: https://twiggy-genie-alpha-fawn.vercel.app/mcp
+- Hosting: Vercel
+- Production database: Prisma Postgres
+- Local development database: SQLite
+- Model: Gemini 3.1 Flash-Lite
+- Official evaluation: 35/40
+- Task success: 87.5%
+- Recorded constraint violations: 0
+- Average tool calls: 3.175
+- Average latency: 34.36 seconds
+- Median latency: 25.57 seconds
+- P95 latency: 107.44 seconds
+- Input tokens: 327756
+- Output tokens: 4170
+- Estimated cost: USD 0.088194
+- Regression tests: 20/20 passed
+- Remote MCP smoke test: PASS
+
+Cost represents the estimated paid-tier equivalent of recorded
+tokens, not actual billing.
+
+Production evidence:
+- [Summary](evals/production_final/summary.json)
+- [Detailed results](evals/production_final/results.json)
+- [Regression tests](tests/final_regression_results.txt)
+- [MCP smoke test](tests/live_mcp_test_results.txt)
+
+Remaining failed cases: 5, 15, 20, 29 and 34.
+The catalogue feasibility audit documents the unavailable dishes.
+The official dataset and evaluation criteria remain unchanged.
+
+For test access, use Try demo or POST /api/eval/token.
+A shared static password is intentionally not provided.
+
+These production results supersede earlier development results.

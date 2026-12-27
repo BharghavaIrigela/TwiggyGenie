@@ -80,3 +80,25 @@ Simulator derives status from durable creation timestamp and configured step sec
 
 ## Trade-offs
 Single service and SQLite minimize deployment moving parts and simplify walkthrough. Persistent disk and single instance are necessary. The catalogue is immutable; no dynamic inventory. SSE tool traces and final responses stream as events, not LLM token deltas. Voice and live Gemini require browser/API verification. Safety proxy evaluation is not a proof of universal robustness.
+
+## Production Deployment Architecture
+
+The original diagrams describe the shared logical architecture
+and local SQLite implementation.
+
+The deployed application runs on Vercel using FastAPI and
+persistent Prisma Postgres through the Vercel Marketplace.
+
+- Local development: SQLite.
+- Production: PostgreSQL via the existing psycopg storage adapter.
+- Transaction-level advisory locking preserves serialized
+  checkout operations in PostgreSQL.
+- Authentication, carts, confirmations and orders persist in
+  PostgreSQL across serverless requests.
+- The Gemini agent and remote MCP server share the commerce tools.
+- The catalogue uses the original read-only dataset.
+
+Trade-offs: PostgreSQL provides durable serverless persistence,
+while serialized writes simplify transaction correctness at the
+expense of maximum concurrent write throughput. Serverless
+execution limits and model latency remain scaling considerations.
